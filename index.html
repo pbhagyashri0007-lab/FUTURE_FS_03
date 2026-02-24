@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chill Bean Café | Pune</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">☕ Chill Bean Café</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to Chill Bean Café</h1>
+    <p>Premium Coffee Experience in Pune</p>
+    <button onclick="scrollToContact()">Visit Us</button>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Rich and strong coffee</p>
+            <span>₹60</span>
+        </div>
+
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Perfect blend with milk foam</p>
+            <span>₹90</span>
+        </div>
+
+        <div class="card">
+            <h3>Cold Coffee</h3>
+            <p>Chilled creamy coffee</p>
+            <span>₹120</span>
+        </div>
+
+        <div class="card">
+            <h3>Sandwich</h3>
+            <p>Fresh and tasty</p>
+            <span>₹100</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2>Gallery</h2>
+
+    <div class="gallery-container">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0">
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form onsubmit="showMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p>📍 FC Road, Pune, Maharashtra</p>
+    <p>📞 9876543210</p>
+
+</section>
+
+<footer>
+    <p>© 2026 Chill Bean Café | Pune</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
